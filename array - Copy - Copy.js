@@ -1,0 +1,1 @@
+let mobile=["opp0","vivo","redmi",]
